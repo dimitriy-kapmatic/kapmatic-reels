@@ -7,7 +7,7 @@ Salon owners: what if a client who can't make it moved her appointment instead o
 
 The salon and client on screen are made up.
 
-Comment NOSHOW and we'll send you this reminder, plus two more.
+Comment REMIND and we'll send you this reminder, plus two more.
 
 Follow @getkapmatic for more automations, shown working.
 
